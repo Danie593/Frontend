@@ -1,0 +1,660 @@
+/*Reset Universal*/
+
+.header_Anuncios {
+    background-image: url(Imagen/header.jpg);
+    background-position: center center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    color: white;
+}
+
+@font-face {
+    font-family: Lato;
+    src: url(Fonts/Lato-Regular.ttf)
+}
+
+.imagen_debajo {
+    background-image: url(Imagen/encuentra.jpg);
+    background-position: center center;
+    background-size: cover;
+    height: 400px;
+    min-height: 400px;
+}
+
+h2 {
+    text-decoration: none;
+    color: white;
+    padding-top: 63px;
+    margin: 10px;
+    font-size: 40px;
+}
+
+.texto_completo {
+    display: flex;
+    background-color: none;
+    color: white;
+}
+
+p {
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+}
+
+.Boton {
+    padding: 10px 10px;
+    background-color: #ff5e00;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    width: 130px;
+    margin: 10px;
+}
+
+.Encuentra_tu_casa {
+    display: flex;
+    flex: 1;
+    justify-content: start;
+}
+
+.logo {
+    display: flex;
+    justify-content: flex-start;
+    flex: 1;
+}
+
+.numero_icono {
+    background-color: none;
+    color: black;
+    width: 30px;
+}
+
+.nav1 {
+    display: flex;
+    flex: 1;
+    justify-content: end;
+    gap: 10px;
+    text-align: none;
+    padding-top: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    margin: 5px;
+}
+
+.Frase_debajo {
+    display: flex;
+    flex: 2;
+    justify-content: flex-end;
+    margin: 20px;
+    text-transform: uppercase;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+header p {
+    text-decoration: none;
+    color: white;
+    padding-top: 800px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+
+/*vivendas en venta*/
+
+.titul_contenidor2 {
+    flex: 1;
+    text-align: center;
+    font-size: 40px;
+}
+
+.titul_vivenda2 {
+    flex: auto;
+}
+
+.descripcion_vivenda2 {
+    flex: 1;
+    font-size: 14px;
+    margin: 10px;
+}
+
+.precio_vivenda2 {
+    flex: 1;
+    font-size: 12px;
+    margin: 10px;
+}
+
+.color_vivenda2 {
+    background-color: none;
+    color: green;
+}
+
+.imatge_vater,
+.imatge_coche,
+.imatge_dormitoris {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.imatge_vater {
+    margin-top: -10px;
+}
+
+
+/*Casa y Apartamentos*/
+
+.Casa_i_apartaments {
+    text-align: center;
+    background-color: none;
+    color: black;
+    font-weight: bold;
+}
+
+.casa_i_color {
+    background-color: none;
+    color: black;
+}
+
+
+/* TÍTULO */
+
+.mas_sobre_nosotros {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    padding: 40px;
+    background-color: none;
+    color: black;
+}
+
+
+/* CONTENEDOR FLEX */
+
+.contenidor {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+/* CAJAS */
+
+.item_mes_sobre_nosaltres {
+    flex: 1;
+    text-align: center;
+    margin: 15px 0;
+    max-width: 300px;
+}
+
+.item_mes_sobre_nosaltres h3 {
+    flex: 2;
+    text-transform: uppercase;
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.item_mes_sobre_nosaltres p {
+    flex: 3;
+    font-size: 14px;
+}
+
+.esquerra {
+    display: flex;
+    text-decoration: none;
+    text-align: left;
+    gap: 10px;
+}
+
+.dreta {
+    text-align: center;
+}
+
+.color {
+    color: black;
+}
+
+.color h2 {
+    color: black;
+    text-align: center;
+}
+
+.texto_izquierda h3 {
+    justify-content: start;
+}
+
+.texto_izquierda p {
+    justify-content: start;
+}
+
+.contenido_abajo {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-self: flex-start;
+}
+
+.contenido_abajo h2 {
+    font-size: 36px;
+    line-height: 1.3;
+    text-transform: uppercase;
+    padding-top: 65vh;
+}
+
+.header_dos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.centrar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.contenidor2 {
+    background-color: rgb(179, 176, 176);
+    width: 10px;
+}
+
+.contenidor2 img {
+    width: 100%;
+    width: 300px;
+}
+
+.contenidor2 h3 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.contenidor2 p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.item_vivenda2 {
+    text-align: center;
+    justify-content: center;
+}
+
+.precio_dos {
+    font-weight: bold;
+    color: greenyellow;
+}
+
+.icono_dos {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    margin: -60px 0;
+    height: 200px;
+    align-items: center;
+    gap: 15px;
+}
+
+.contenedor_propiedades {
+    display: flex;
+    flex-wrap: wrap;
+    /* para que bajen cada 3 */
+    gap: 17px;
+    /* más juntas (antes 30px) */
+    padding: 0 20px;
+    justify-content: center;
+    /* centra las filas */
+}
+
+.propiedad {
+    background-color: #e0ddddb9;
+    flex: 0 0 32%;
+    /* 3 por fila */
+    box-sizing: border-box;
+    border: 1px solid black;
+}
+
+.contenedor_propiedades h3 {
+    padding: 10px;
+    text-align: start;
+}
+
+.contenedor_propiedades p {
+    padding: 10px;
+}
+
+.propiedad img {
+    width: 100%;
+    height: 300px;
+}
+
+.propiedad h3 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.propiedad p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.precio {
+    font-weight: bold;
+    color: #32cc39;
+}
+
+.iconos {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 0;
+    margin: -60px 0;
+    height: 200px;
+    align-items: center;
+    gap: 15px;
+}
+
+.boton {
+    display: block;
+    background-color: #f38200;
+    color: white;
+    width: 140px;
+    max-width: 80%;
+    text-decoration: none;
+    text-align: center;
+    padding: 8px 12px;
+    margin: 12px auto;
+    /* centra el botón horizontalmente */
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+
+/* Mantener variante verde más pequeña si existe */
+
+.boton.verde {
+    background-color: #2bbe32;
+    border-radius: 10px;
+    width: 120px;
+    text-align: center;
+}
+
+
+/* Iconos más pequeños dentro de las tarjetas de propiedad */
+
+.propiedad .iconos img {
+    width: 22px;
+    height: auto;
+    display: inline-block;
+}
+
+.propiedad .numero_icono {
+    font-size: 14px;
+    width: auto;
+    margin-left: 6px;
+}
+
+.propiedad .iconos {
+    gap: 8px;
+}
+
+.ver_todas {
+    text-align: right;
+    margin: 70px;
+    margin-right: 130px;
+}
+
+.iconos {
+    padding: 10px 20px;
+}
+
+.numeros {
+    text-align: center;
+}
+
+
+/* ===== SECCIÓN BLOG Y COMENTARIOS (UNO AL LADO DEL OTRO) ===== */
+
+.contenedor_completo {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.titulos_seccion {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.Nuestro_comentario,
+.Nuestro_Blog {
+    font-size: 40px;
+    color: black;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.Nuestro_comentario {
+    text-align: left;
+    flex: 2;
+}
+
+.Nuestro_Blog {
+    text-align: right;
+    flex: 1;
+}
+
+
+/* Contenedor principal con dos columnas */
+
+.contenedor_blog_y_comentarios {
+    display: flex;
+    gap: 40px;
+}
+
+
+/* Columna izquierda: Blog */
+
+.columna_blog {
+    flex: 2;
+}
+
+.articulo_blog {
+    background-color: floralwhite;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.imagen_blog1 {
+    flex-shrink: 0;
+}
+
+.imagen_blog1 img {
+    width: 200px;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.contenidor_blog2 {
+    flex: 1;
+}
+
+.Titulo_blog1 h3 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+    color: #333;
+}
+
+.linea {
+    height: 3px;
+    width: 60px;
+    background-color: green;
+    margin: 10px 0;
+}
+
+.contenidor_blog2 span {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* Columna derecha: Comentarios - CORREGIDO */
+
+.columna_comentarios {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contenedor_comentarios {
+    background-color: rgb(97, 239, 97);
+    border-radius: 15px;
+    padding: 30px;
+    position: relative;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* Distribuye el contenido */
+}
+
+.comentarios_abajo {
+    position: relative;
+    flex: 1;
+}
+
+.comentarios_abajo img {
+    position: absolute;
+    top: -25px;
+    left: 25px;
+    width: 50px;
+    height: 50px;
+    z-index: 2;
+}
+
+.texto_perfecto {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    margin-top: 35px;
+    /* Más espacio para las comillas */
+    margin-bottom: 20px;
+    padding: 0;
+}
+
+.nombre_comentario {
+    color: #333;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: right;
+    margin: 0;
+    padding-top: 10px;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    /* Línea separadora opcional */
+}
+
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .contenedor_blog_y_comentarios {
+        flex-direction: column;
+    }
+    .titulos_seccion {
+        flex-direction: column;
+        text-align: center;
+    }
+    .Nuestro_comentario,
+    .Nuestro_Blog {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .articulo_blog {
+        flex-direction: column;
+    }
+    .imagen_blog1 img {
+        width: 100%;
+        height: 200px;
+    }
+    .columna_comentarios {
+        min-width: auto;
+    }
+    .contenedor_comentarios {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .Nuestro_comentario,
+    .Nuestro_Blog {
+        font-size: 30px;
+    }
+    .contenedor_completo {
+        padding: 20px 10px;
+    }
+    .texto_perfecto {
+        font-size: 14px;
+    }
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #333333;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.esquerra {
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.esquerra a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+.esquerra a:hover {
+    color: #ff5e00;
+}
+
+.margenes {
+    margin: 0 8vw;
+}
+
+
+/* Paginas Anuncios */
+
+.Titulo_arriba {
+    background-color: rgb(65, 62, 62);
+    display: flex;
+    flex: 1;
+}
+
+.Titulo_arriba_nav {
+    flex: 1;
+    justify-content: right;
+    padding: 25px;
+    text-align: right;
+}
